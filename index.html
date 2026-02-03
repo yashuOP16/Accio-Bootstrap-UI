@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Custom Gallery Layout</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">My Website</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#Gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Carousel -->
+  <section class="mt-5">
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+      </div>
+
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade" class="d-block w-100 hero-img">
+          <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+            <h1 class="fw-bold">Build Modern Websites</h1>
+            <p>Using HTML, CSS & Bootstrap</p>
+            <a href="#" class="btn btn-primary btn-lg">Get Started</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" class="d-block w-100 hero-img">
+          <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+            <h1 class="fw-bold">Creative Designs</h1>
+            <p>Convert Figma to Website</p>
+            <a href="#" class="btn btn-warning btn-lg">View Work</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" class="d-block w-100 hero-img">
+          <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+            <h1 class="fw-bold">Fully Responsive</h1>
+            <p>Mobile • Tablet • Desktop</p>
+            <a href="#" class="btn btn-success btn-lg">Contact Us</a>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Cards Section -->
+  <section class="py-5">
+    <div class="container">
+      <!-- column till md, row from lg -->
+      <div class="row flex-column align-items-center flex-lg-row g-4">
+
+        <div class="col-12 col-lg-4">
+          <div class="card shadow-sm w-100">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" class="card-img-top">
+            <div class="card-body text-center">
+              <h5 class="card-title">Web Design</h5>
+              <p class="card-text">Modern UI designs using Bootstrap.</p>
+              <a href="#" class="btn btn-outline-primary">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-4">
+          <div class="card shadow-sm w-100">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" class="card-img-top">
+            <div class="card-body text-center">
+              <h5 class="card-title">Development</h5>
+              <p class="card-text">Fast & responsive websites.</p>
+              <a href="#" class="btn btn-outline-primary">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-4">
+          <div class="card shadow-sm w-100">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" class="card-img-top">
+            <div class="card-body text-center">
+              <h5 class="card-title">Marketing</h5>
+              <p class="card-text">Grow your business online.</p>
+              <a href="#" class="btn btn-outline-primary">Read More</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Custom Gallery -->
+  <section id="Gallery" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Photo Gallery</h2>
+      <div class="custom-gallery">
+
+        <!-- Row 1 -->
+        <div class="row1">
+          <!-- Left Big Image -->
+          <img src="images/Gallary/g-5.jpg" class="big" alt="Big 1">
+
+          <!-- Center 2x2 grid -->
+          <div class="center-grid">
+            <img src="images/Gallary/g-2.jpg" alt="Center 1">
+            <img src="images/Gallary/g-3.jpg" alt="Center 2">
+            <img src="images/Gallary/g-4.jpg" alt="Center 3">
+            <img src="images/Gallary/g-1.jpg" alt="Center 4">
+          </div>
+
+          <!-- Right stacked images -->
+          <div class="right-grid">
+            <img src="images/Gallary/g-6.jpg" alt="Right 1">
+            <img src="images/Gallary/g-7.jpg" alt="Right 2">
+          </div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="row2">
+          <!-- Left Big Image -->
+          <img src="images/Gallary/g-8.jpg" class="big" alt="Big 2">
+
+          <!-- Right Wide Image -->
+          <img src="images/Gallary/g-9.jpg" class="wide" alt="Wide 1">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- card section -->
+
+  <section class="py-5">
+    <div class="container">
+      <!-- column till md, row from lg -->
+      <div class="row flex-column align-items-center flex-lg-row g-4">
+
+        <div class="col-12 col-lg-4">
+          <div class="card shadow-sm w-100">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" class="card-img-top">
+            <div class="card-body text-center">
+              <h5 class="card-title">Web Design</h5>
+              <p class="card-text">Modern UI designs using Bootstrap.</p>
+              <a href="#" class="btn btn-outline-primary">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-4">
+          <div class="card shadow-sm w-100">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" class="card-img-top">
+            <div class="card-body text-center">
+              <h5 class="card-title">Development</h5>
+              <p class="card-text">Fast & responsive websites.</p>
+              <a href="#" class="btn btn-outline-primary">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-4">
+          <div class="card shadow-sm w-100">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" class="card-img-top">
+            <div class="card-body text-center">
+              <h5 class="card-title">Marketing</h5>
+              <p class="card-text">Grow your business online.</p>
+              <a href="#" class="btn btn-outline-primary">Read More</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 bg-light">
+    <div class="container text-center">
+
+      <div class="row justify-content-center">
+        <div class="col-12">
+
+          <div class="mb-4">
+            <h5>Useful Links</h5>
+            <a href="#" class="d-block">About Us</a>
+            <a href="#" class="d-block">Services</a>
+            <a href="#" class="d-block">Contact</a>
+          </div>
+
+          <div class="mb-4">
+            <h5>More Links</h5>
+            <a href="#" class="d-block">Blog</a>
+            <a href="#" class="d-block">Careers</a>
+            <a href="#" class="d-block">Privacy Policy</a>
+          </div>
+
+          <div class="mb-4">
+            <h5>Contact Us</h5>
+            <p class="mb-1">Email: info@example.com</p>
+            <p class="mb-0">Phone: +123 456 7890</p>
+          </div>
+
+        </div>
+      </div>
+
+      <hr class="my-4">
+
+      <p class="mb-0">© 2026 My Website | All Rights Reserved</p>
+    </div>
+  </footer>
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
