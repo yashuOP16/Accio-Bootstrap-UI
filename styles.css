@@ -1,0 +1,128 @@
+/* ===== Carousel Fix ===== */
+.carousel,
+.carousel-item,
+.carousel-item img {
+  height: 100vh;
+  /* Full screen */
+}
+
+.carousel-item img {
+  width: 100%;
+  object-fit: cover;
+  /* Image stretch nahi hogi */
+  display: block;
+}
+
+/* ========== Button Hover Effect ========== */
+.carousel-caption .btn {
+  transition: all 0.4s ease;
+  border-radius: 30px;
+}
+
+.carousel-caption .btn:hover {
+  transform: scale(1.1);
+  background: black;
+  color: white;
+}
+
+/* ========== Arrow Hover Glow ========== */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  transition: all 0.3s ease;
+}
+
+.carousel-control-prev:hover .carousel-control-prev-icon,
+.carousel-control-next:hover .carousel-control-next-icon {
+  transform: scale(1.3);
+  filter: brightness(150%);
+}
+
+/* Page scroll stop because of carousel */
+body {
+  overflow-x: hidden;
+}
+
+.custom-gallery img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+.custom-gallery div {
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.custom-gallery img:hover {
+  transform: scale(1.07);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+}
+
+
+/* ROW 1 layout */
+.custom-gallery .row1 {
+  display: grid;
+  grid-template-columns: 1.8fr 2.5fr 1fr;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+/* Center 2x2 images */
+.center-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+/* Right stacked */
+.right-grid {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 15px;
+}
+
+/* Row 2 */
+.custom-gallery .row2 {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 15px;
+}
+
+/* Big image */
+.custom-gallery .big {
+  height: 100%;
+}
+
+/* Wide image */
+.custom-gallery .wide {
+  height: 100%;
+}
+
+/* ===== Responsive ===== */
+
+@media(max-width:992px) {
+
+  .custom-gallery .row1 {
+    grid-template-columns: 1fr;
+  }
+
+  .center-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .custom-gallery .row2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width:576px) {
+
+  .center-grid {
+    grid-template-columns: 1fr;
+  }
+}
